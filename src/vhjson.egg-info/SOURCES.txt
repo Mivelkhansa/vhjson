@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/vhjson/__init__.py
+src/vhjson/__init__.pyi
+src/vhjson/main.c
+src/vhjson/parser.c
+src/vhjson/parser.h
+src/vhjson/py.typed
+src/vhjson/tokenizer.c
+src/vhjson/tokenizer.h
+src/vhjson.egg-info/PKG-INFO
+src/vhjson.egg-info/SOURCES.txt
+src/vhjson.egg-info/dependency_links.txt
+src/vhjson.egg-info/top_level.txt
+test/test.py

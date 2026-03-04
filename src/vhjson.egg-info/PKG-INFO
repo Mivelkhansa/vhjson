@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: vhjson
+Version: 0.1.0
+Summary: Vhjson is a parser for json written in c, for the python programming language.
+Author-email: mivelkhansa <mivelkhansa6@gmail.com>
+Requires-Python: >=3.13
+Description-Content-Type: text/markdown
+
+# vhjson
+## this is a parser for json written in c, for the python programming language.
+caution, this is a hobby project. Don't use it in production system

@@ -1,0 +1,23 @@
+[project]
+name = "vhjson"
+version = "0.1.0"
+description = "Vhjson is a parser for json written in c, for the python programming language."
+readme = "README.md"
+authors = [
+    { name = "mivelkhansa", email = "mivelkhansa6@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+ext-modules = [
+    { name = "vhjson.vhjson", sources = [
+        "src/vhjson/main.c",
+        "src/vhjson/tokenizer.c",
+        "src/vhjson/parser.c",
+    ] }
+]
